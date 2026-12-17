@@ -10,3 +10,7 @@ archive/
 
 __pycache__/
 *.pyc
+
+# local files
+reports/
+run_daily.bat
