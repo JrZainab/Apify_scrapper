@@ -1,0 +1,9 @@
+{
+    "maxItems": 5000,
+    "maxPostsPerGroup": 5000,
+    "postsNewerThan": "2026-10-01",
+    "sortOrder": "NEW_POSTS",
+    "targets": [
+        "https://www.facebook.com/groups/voiceofcustomerpk/"
+    ]
+}

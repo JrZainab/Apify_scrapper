@@ -1,0 +1,53 @@
+{
+    "topics": {
+        "Changan Alsvin": [
+            "alsvin",
+            "السون",
+            "السوین"
+        ],
+        "Changan Oshan X7": [
+            "oshan",
+            "اوشان"
+        ],
+        "Changan Karvaan": [
+            "karvaan",
+            "karwan",
+            "karvan",
+            "کاروان"
+        ],
+        "Deepal": [
+            "deepal",
+            "ڈیپال"
+        ],
+        "Changan Hunter": [
+            "nevo hunter",
+            "hunter"
+        ],
+        "Changan (general)": [
+            "changan",
+            "چنگان",
+            "چانگان"
+        ]
+    },
+    "content_themes": [
+        "Review",
+        "Comparison",
+        "Price",
+        "Launch",
+        "Offer",
+        "Event",
+        "Showcase",
+        "News",
+        "Maintenance and parts"
+    ],
+    "topic_options": [
+        "Changan Alsvin",
+        "Changan Oshan X7",
+        "Changan Karvaan",
+        "Deepal",
+        "Changan Hunter",
+        "Changan (general)",
+        "Avatr",
+        "Other"
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "maxItems": 3000,
+    "maxPostsPerGroup": 1000,
+    "postsNewerThan": "2 days",
+    "sortOrder": "NEW_POSTS",
+    "targets": [
+        "https://www.facebook.com/groups/voiceofcustomerpk/",
+        "https://www.facebook.com/groups/678072333097583/",
+        "https://www.facebook.com/groups/513669716176875/",
+        "https://www.facebook.com/groups/377824316878624/",
+        "https://www.facebook.com/groups/321120426208952/",
+        "https://www.facebook.com/groups/274031330960986/"
+    ]
+}

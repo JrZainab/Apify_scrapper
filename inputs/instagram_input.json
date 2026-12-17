@@ -1,0 +1,8 @@
+{
+    "accounts": ["pakwheels", "olxpkmotors", "zill_e_subhan", "paknev.official"],
+    "maxPages": 1,
+    "maxPagesPerAccount": {
+        "pakwheels": 3,
+        "olxpkmotors": 2
+    }
+}

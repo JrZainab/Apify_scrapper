@@ -1,0 +1,12 @@
+# secrets
+.env
+config.ini
+
+# data, outputs and backups
+data/
+logs/
+results/
+archive/
+
+__pycache__/
+*.pyc

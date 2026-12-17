@@ -1,0 +1,26 @@
+# Install everything with one command:
+#   pip install -r requirements.txt
+
+# Extra download location for the CPU build of torch
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# fetch
+requests
+python-dotenv
+
+# APIs (routes.py)
+Flask
+
+# database
+SQLAlchemy
+PyMySQL
+
+# reading Urdu and English writing inside pictures
+easyocr
+
+# sentiment
+torch==2.15.0+cpu
+transformers
+accelerate
+safetensors
+huggingface_hub
